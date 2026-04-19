@@ -1,0 +1,424 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/Jhansi/ontologies/Hotel_Booking_System"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/Jhansi/ontologies/Hotel_Booking_System">
+    <Prefix name="" IRI="http://www.semanticweb.org/Jhansi/ontologies/Hotel_Booking_System#"/>
+    <Prefix name="hbs" IRI="http://www.semanticweb.org/Jhansi/ontologies/Hotel_Booking_System#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Amenity"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Booking"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Guest"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hotel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Payment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Person"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Room"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Staff"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assignedRoom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#booksRoom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasGuest"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasPayment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStaff"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#offersAmenity"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#amenityName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#bookingDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hotelName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#paymentAmount"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#personName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roomNumber"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Amenity_Spa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Amenity_Wifi"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Booking_H001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Booking_H002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Guest_Meena"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Guest_Varun"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Payment_H001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Payment_H002"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Room_101"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Room_205"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Staff_Deepa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Staff_Karthik"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Booking"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#assignedRoom"/>
+            <Class IRI="#Room"/>
+        </ObjectExactCardinality>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Guest"/>
+        <Class IRI="#Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Staff"/>
+        <Class IRI="#Person"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Amenity"/>
+        <Class IRI="#Person"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Booking"/>
+        <Class IRI="#Payment"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Hotel"/>
+        <Class IRI="#Person"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Person"/>
+        <Class IRI="#Room"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Amenity"/>
+        <NamedIndividual IRI="#Amenity_Spa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Amenity"/>
+        <NamedIndividual IRI="#Amenity_Wifi"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Booking"/>
+        <NamedIndividual IRI="#Booking_H001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Booking"/>
+        <NamedIndividual IRI="#Booking_H002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Hotel"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Guest"/>
+        <NamedIndividual IRI="#Guest_Meena"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Guest"/>
+        <NamedIndividual IRI="#Guest_Varun"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Payment"/>
+        <NamedIndividual IRI="#Payment_H001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Payment"/>
+        <NamedIndividual IRI="#Payment_H002"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Room"/>
+        <NamedIndividual IRI="#Room_101"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Room"/>
+        <NamedIndividual IRI="#Room_205"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Staff"/>
+        <NamedIndividual IRI="#Staff_Deepa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Staff"/>
+        <NamedIndividual IRI="#Staff_Karthik"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#assignedRoom"/>
+        <NamedIndividual IRI="#Booking_H001"/>
+        <NamedIndividual IRI="#Room_101"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPayment"/>
+        <NamedIndividual IRI="#Booking_H001"/>
+        <NamedIndividual IRI="#Payment_H001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#assignedRoom"/>
+        <NamedIndividual IRI="#Booking_H002"/>
+        <NamedIndividual IRI="#Room_205"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasPayment"/>
+        <NamedIndividual IRI="#Booking_H002"/>
+        <NamedIndividual IRI="#Payment_H002"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGuest"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Guest_Meena"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasGuest"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Guest_Varun"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasStaff"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Staff_Deepa"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasStaff"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Staff_Karthik"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#offersAmenity"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Amenity_Spa"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#offersAmenity"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <NamedIndividual IRI="#Amenity_Wifi"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#booksRoom"/>
+        <NamedIndividual IRI="#Guest_Meena"/>
+        <NamedIndividual IRI="#Booking_H001"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#booksRoom"/>
+        <NamedIndividual IRI="#Guest_Varun"/>
+        <NamedIndividual IRI="#Booking_H002"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#amenityName"/>
+        <NamedIndividual IRI="#Amenity_Spa"/>
+        <Literal>Spa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#amenityName"/>
+        <NamedIndividual IRI="#Amenity_Wifi"/>
+        <Literal>Free WiFi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#bookingDate"/>
+        <NamedIndividual IRI="#Booking_H001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-22T14:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#bookingDate"/>
+        <NamedIndividual IRI="#Booking_H002"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2026-04-23T11:30:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hotelName"/>
+        <NamedIndividual IRI="#GrandStayHotel"/>
+        <Literal>Grand Stay Hotel</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#personName"/>
+        <NamedIndividual IRI="#Guest_Meena"/>
+        <Literal>Meena Joseph</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#personName"/>
+        <NamedIndividual IRI="#Guest_Varun"/>
+        <Literal>Varun Reddy</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#paymentAmount"/>
+        <NamedIndividual IRI="#Payment_H001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">4500.00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#paymentAmount"/>
+        <NamedIndividual IRI="#Payment_H002"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6200.00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomNumber"/>
+        <NamedIndividual IRI="#Room_101"/>
+        <Literal>101</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roomNumber"/>
+        <NamedIndividual IRI="#Room_205"/>
+        <Literal>205</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#personName"/>
+        <NamedIndividual IRI="#Staff_Deepa"/>
+        <Literal>Deepa Nair</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#personName"/>
+        <NamedIndividual IRI="#Staff_Karthik"/>
+        <Literal>Karthik Rao</Literal>
+    </DataPropertyAssertion>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assignedRoom"/>
+        <Class IRI="#Booking"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#booksRoom"/>
+        <Class IRI="#Guest"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasGuest"/>
+        <Class IRI="#Hotel"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasPayment"/>
+        <Class IRI="#Booking"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStaff"/>
+        <Class IRI="#Hotel"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#offersAmenity"/>
+        <Class IRI="#Hotel"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assignedRoom"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#booksRoom"/>
+        <Class IRI="#Booking"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasGuest"/>
+        <Class IRI="#Guest"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasPayment"/>
+        <Class IRI="#Payment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStaff"/>
+        <Class IRI="#Staff"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#offersAmenity"/>
+        <Class IRI="#Amenity"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#amenityName"/>
+        <Class IRI="#Amenity"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#bookingDate"/>
+        <Class IRI="#Booking"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hotelName"/>
+        <Class IRI="#Hotel"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#paymentAmount"/>
+        <Class IRI="#Payment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#personName"/>
+        <Class IRI="#Person"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#roomNumber"/>
+        <Class IRI="#Room"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#amenityName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#bookingDate"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hotelName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#paymentAmount"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#personName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#roomNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+
